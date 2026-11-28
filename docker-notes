@@ -1,0 +1,3 @@
+Docker is a containerization platform.
+Docker packages applications and their depedencies into containers.
+Containers help applications run consistently across different environments.
